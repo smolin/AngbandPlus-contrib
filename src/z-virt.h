@@ -186,7 +186,6 @@ extern vptr (*ralloc_aux)(huge);
 extern vptr rnfree(vptr p /*, huge len */);
 
 /* Panic, attempt to Allocate 'len' bytes */
-extern vptr rpanic(huge len);
 
 /* Allocate (and return) 'len', or dump core */
 extern vptr ralloc(huge len);

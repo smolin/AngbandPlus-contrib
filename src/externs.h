@@ -751,6 +751,7 @@ extern void update_smart_learn(monster_type *m_ptr, int what);
 extern s16b player_place(int y, int x);
 extern void monster_swap(int y1, int x1, int y2, int x2);
 extern object_type *monster_carry(int m_idx, object_type *j_ptr);
+extern s16b monster_place(int y, int x, monster_type *n_ptr);
 #endif
 
 
@@ -834,6 +835,7 @@ extern void place_object(int y, int x, bool good, bool great, int how, int idx);
 extern bool make_gold(object_type *j_ptr, int how, int idx, int coin_type);
 extern void place_gold(int y, int x, int how, int idx);
 extern object_type *drop_near(object_type *j_ptr, int chance, int y, int x);
+extern s16b floor_carry(int y, int x, object_type *j_ptr);
 extern void acquirement(int y1, int x1, int num, bool great);
 extern void pick_trap(int y, int x);
 extern void place_trap(int y, int x);

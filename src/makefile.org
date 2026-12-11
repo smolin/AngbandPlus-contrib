@@ -75,8 +75,8 @@ OBJS = \
 CC = gcc
 
 # One possible set of CFLAGS/LIBS. Modify as desired.
-CFLAGS = $(GCC_CFLAGS) $(X11_CFLAGS) $(GCU_CFLAGS) $(GTK_CFLAGS)
-LIBS =                 $(X11_LIBS)   $(GCU_LIBS)   $(GTK_LIBS)
+CFLAGS = $(GCC_CFLAGS) $(GCU_CFLAGS)
+LIBS =                 $(GCU_LIBS)
 
 #
 # Standard version (see main-x11.c, main-gtk.c and main-gcu.c)
